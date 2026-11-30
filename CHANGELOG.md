@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.2.2](https://github.com/mpaland/printf/compare/v4.2.1...v4.2.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **config:** Introduce printf_config_template.h for customization ([7c3d768](https://github.com/mpaland/printf/commit/7c3d768f4d75a7d609e0bedf4e04c2ba05cd667c))
+
 ## [4.2.1](https://github.com/mpaland/printf/compare/v4.2.0...v4.2.1) (2026-11-11)
 
 
